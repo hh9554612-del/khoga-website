@@ -1,0 +1,71 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+header{
+    background:#d35400;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+.banner{
+    background:url("https://picsum.photos/1200/400?food") no-repeat center;
+    background-size:cover;
+    padding:100px 20px;
+    text-align:center;
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+.slogan{
+    background:#fdebd0;
+    padding:40px 20px;
+}
+.row{
+    display:flex;
+    flex-wrap:wrap;
+    text-align:center;
+}
+.block_3{
+    width:33.33%;
+    padding:15px;
+}
+.block_3 h3{
+    color:#d35400;
+}
+.content{
+    padding:40px 20px;
+}
+.content-row{
+    display:flex;
+    flex-wrap:wrap;
+}
+.content-box{
+    width:50%;
+    padding:15px;
+}
+.content-box img{
+    width:100%;
+    border-radius:10px;
+}
+button{
+    padding:10px 20px;
+    background:#e74c3c;
+    color:white;
+    border:none;
+    border-radius:5px;
+}
+footer{
+    background:#c0392b;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+a{
+    text-decoration:none;
+    color:white;
+    margin:0 10px;
+}
